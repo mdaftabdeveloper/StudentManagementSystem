@@ -1,0 +1,32 @@
+{
+  "name": "studentmanagementsystem",
+  "version": "1.0.0",
+  "description": "demo project to show crud operations",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mdaftabdeveloper/StudentManagementSystem.git"
+  },
+  "author": "Md Aftab Alam",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mdaftabdeveloper/StudentManagementSystem/issues"
+  },
+  "homepage": "https://github.com/mdaftabdeveloper/StudentManagementSystem#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^2.7.0",
+    "dotenv": "^17.2.1",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.0",
+    "mongoose-timestamps": "^0.0.1",
+    "multer": "^2.0.2",
+    "nodemailer": "^7.0.5",
+    "streamifier": "^0.1.1",
+    "timestamps": "^0.1.3"
+  }
+}

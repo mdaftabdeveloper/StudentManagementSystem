@@ -1,0 +1,5 @@
+ECHO is on.
+# Environment variables
+.env
+.hintrc
+node_modules/
